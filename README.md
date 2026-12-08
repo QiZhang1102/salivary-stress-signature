@@ -2,6 +2,8 @@
 
 三个方向的第二轮计算已完成，包含可复现脚本、数据审计、聚合结果和 **10 张图**。完整结论见[第二轮结果总览](reports/round2/README.md)。
 
+**下一轮建议：呼吸暂停 > 01A 唾液 > 皮肤水合，研究工时暂按 50% / 35% / 15% 分配。** 依据是现有证据、数据可得性和下一步验证成本；不同任务的分数不横向比较。[优先级、具体数据入口、模型改进、6 周实验与继续／停止条件](docs/portfolio/NEXT_ROUND_PLAN.md)已更新。新计划尚未执行，当前仍先做公开数据计算。
+
 | 方向 | 本轮实证 | 主要结果 |
 |---|---|---|
 | [01A 唾液](reports/round2/saliva/RESULTS.md) | TSST / Academic4 重复嵌套验证、整块置换、冻结 TSST→MAST 迁移 | 按日期留出双指标 AUROC 五次均值 0.620，增益不稳健；cortisol 分支在 MAST 的探索性迁移 AUROC 0.720 |
@@ -26,7 +28,7 @@ pytest -q
 
 固定复现环境用 `python -m pip install -r requirements-round2-lock.txt`，再执行 `python -m pip install --no-deps -e .`。单独运行方式、参数和计算边界见[第二轮报告](reports/round2/README.md)。
 
-## 01A 计算主线
+## 01A 既有计算模块
 
 用公开数据检验：**经过个体基线校正，精简的唾液指标组合，能否在未见过的受试者上提供超出 cortisol-only 的预测价值？**
 
