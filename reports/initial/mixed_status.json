@@ -1,0 +1,18 @@
+{
+  "cortisol": {
+    "converged": true,
+    "n": 1005,
+    "subjects": 144,
+    "formula": "log_cortisol ~ C(target) * C(visit) + age + female + wake_hours",
+    "warnings": [],
+    "interpretation": "Descriptive full-cohort model; exploratory unadjusted coefficient p-values, not prediction validation"
+  },
+  "saa": {
+    "converged": true,
+    "n": 994,
+    "subjects": 144,
+    "formula": "log_saa ~ C(target) * C(visit) + age + female + wake_hours",
+    "warnings": [],
+    "interpretation": "Descriptive full-cohort model; exploratory unadjusted coefficient p-values, not prediction validation"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "tsst": {
+    "title": "Trier social stress test and food-choice",
+    "repository": "https://osf.io/6mvq7/",
+    "paper": "https://doi.org/10.1016/j.dib.2021.107245",
+    "download": "https://osf.io/download/2ceky/",
+    "filename": "tsst.xlsx",
+    "sha256": "dc1c7de0f32cbf7f555e7d9b74b290efa8ec6a3498d76ada09e139b7a8fd1472",
+    "expected_subjects": 144,
+    "license_note": "Consult the OSF project terms; raw data are not redistributed here."
+  },
+  "academic4": {
+    "title": "Academic stress through salivary biomarkers",
+    "repository": "https://plos.figshare.com/articles/dataset/_p_Analyzed_data_p_/31105899",
+    "paper": "https://doi.org/10.1371/journal.pone.0340316",
+    "download": "https://ndownloader.figshare.com/files/61165413",
+    "filename": "academic4.xlsx",
+    "sha256": "509d2a8fca3e8b12d13bc8bf25a22257d08eab94c6be23a35fb355909a4f9f6a",
+    "expected_subjects": 81,
+    "license_note": "Source dataset: CC BY 4.0; cite original authors."
+  },
+  "mast": {
+    "title": "Acute stress responses induced by MAST in healthy Chinese individuals",
+    "repository": "https://osf.io/jbecx/",
+    "paper": "https://doi.org/10.1038/s41597-025-06362-1",
+    "download": "https://osf.io/download/6b12cecff4a32e540b235e96/",
+    "filename": "mast.xlsx",
+    "sha256": "89459ef78a99bbde808c523299df084709a07c976fea3755294d19417196d939",
+    "expected_subjects": 371,
+    "license_note": "Consult the OSF project terms; source snapshot is the 2026-12-04 recoded workbook."
+  }
+}

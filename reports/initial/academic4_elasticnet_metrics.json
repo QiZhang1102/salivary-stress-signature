@@ -1,0 +1,750 @@
+{
+  "dataset": "academic4",
+  "model": "elasticnet",
+  "seed": 20261207,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "subjects": 81,
+  "observations": 81,
+  "endpoint": "SISCO_stress_percentage",
+  "interval_scope": "95% subject-bootstrap intervals conditional on fitted OOF models; no multiplicity adjustment",
+  "results": {
+    "covariates": {
+      "mae": 9.689717564306685,
+      "r2": -0.012865831149856843,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [],
+          "parameters": {
+            "model__alpha": 1.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female"
+            ]
+          },
+          "inner_score": -9.941610679533209,
+          "test_metrics": {
+            "mae": 8.364812400230281,
+            "r2": -0.007449821909056631
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [],
+          "parameters": {
+            "model__alpha": 1.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female"
+            ]
+          },
+          "inner_score": -9.477655237977807,
+          "test_metrics": {
+            "mae": 10.836470691269563,
+            "r2": -0.02658833411255368
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female"
+            ]
+          },
+          "inner_score": -9.839366539631959,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {},
+      "mae_ci95": [
+        8.118684368969403,
+        11.027856918048892
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        -0.14594978264725392,
+        0.08115988791894156
+      ],
+      "improvement_vs_cortisol": -0.02375806775955347
+    },
+    "cortisol": {
+      "mae": 9.665959496547131,
+      "r2": -0.006911037904635098,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.950969122954714,
+          "test_metrics": {
+            "mae": 8.539968297101446,
+            "r2": -0.009381214258809
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.50679904089282,
+          "test_metrics": {
+            "mae": 10.541039576365662,
+            "r2": -0.0012015898939639058
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.839366539631959,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 1.0
+      },
+      "mae_ci95": [
+        8.183859896446227,
+        11.012233637158152
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_vs_cortisol": 0.0
+    },
+    "selected_1": {
+      "mae": 9.734667022556762,
+      "r2": -0.021022102996568037,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 0.1,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.929115311331481,
+          "test_metrics": {
+            "mae": 8.624735242018822,
+            "r2": -0.056860066800616726
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 1.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.482554685727305,
+          "test_metrics": {
+            "mae": 10.804104481872038,
+            "r2": -0.026091029471692284
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.838574608945416,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 0.4,
+        "il1b": 0.4,
+        "iga": 0.2
+      },
+      "mae_ci95": [
+        8.193595978149364,
+        11.071828478786363
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        -0.24952414060179365,
+        0.08444122237364915
+      ],
+      "improvement_vs_cortisol": -0.06870752600963037
+    },
+    "selected_2": {
+      "mae": 9.649329054876922,
+      "r2": -0.007886818873050316,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol",
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "il1b",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 1.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_il1b",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.94691611576966,
+          "test_metrics": {
+            "mae": 8.455776686146015,
+            "r2": -0.015204629912565215
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol",
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.50679904089282,
+          "test_metrics": {
+            "mae": 10.541039576365662,
+            "r2": -0.0012015898939639058
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol",
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol",
+            "il1b"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b"
+            ]
+          },
+          "inner_score": -9.838574608945416,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 0.8,
+        "il1b": 1.0,
+        "iga": 0.2
+      },
+      "mae_ci95": [
+        8.150697571150777,
+        10.991658267955422
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        -0.03564830126202225,
+        0.0673964059995135
+      ],
+      "improvement_vs_cortisol": 0.016630441670208995
+    },
+    "selected_3": {
+      "mae": 9.665959496547131,
+      "r2": -0.006911037904635098,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp"
+            ]
+          },
+          "inner_score": -9.950969122954714,
+          "test_metrics": {
+            "mae": 8.539968297101446,
+            "r2": -0.009381214258809
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp"
+            ]
+          },
+          "inner_score": -9.50679904089282,
+          "test_metrics": {
+            "mae": 10.541039576365662,
+            "r2": -0.0012015898939639058
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp"
+            ]
+          },
+          "inner_score": -9.838574608945416,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 1.0,
+        "il1b": 1.0,
+        "iga": 0.4,
+        "crp": 0.6
+      },
+      "mae_ci95": [
+        8.183859896446227,
+        11.012233637158152
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_vs_cortisol": 0.0
+    },
+    "all_4": {
+      "mae": 9.665959496547131,
+      "r2": -0.006911037904635098,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.801902365413488,
+          "test_metrics": {
+            "mae": 9.237506993286445,
+            "r2": -0.0328210167293399
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.950969122954714,
+          "test_metrics": {
+            "mae": 8.539968297101446,
+            "r2": -0.009381214258809
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.50679904089282,
+          "test_metrics": {
+            "mae": 10.541039576365662,
+            "r2": -0.0012015898939639058
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.254759378779852,
+          "test_metrics": {
+            "mae": 11.169610507246375,
+            "r2": -0.008536644951719907
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol",
+            "il1b",
+            "crp",
+            "iga"
+          ],
+          "parameters": {
+            "model__alpha": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "female",
+              "log_cortisol",
+              "log_il1b",
+              "log_crp",
+              "log_iga"
+            ]
+          },
+          "inner_score": -9.839266395479799,
+          "test_metrics": {
+            "mae": 8.868450390189517,
+            "r2": -0.060438026007930024
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 1.0,
+        "il1b": 1.0,
+        "crp": 1.0,
+        "iga": 1.0
+      },
+      "mae_ci95": [
+        8.183859896446227,
+        11.012233637158152
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_vs_cortisol": 0.0
+    }
+  }
+}

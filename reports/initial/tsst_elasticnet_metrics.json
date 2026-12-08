@@ -1,0 +1,472 @@
+{
+  "dataset": "tsst",
+  "model": "elasticnet",
+  "seed": 20261207,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "subjects": 144,
+  "observations": 720,
+  "endpoint": "experimental_condition_task_and_recovery",
+  "interval_scope": "95% subject-bootstrap intervals conditional on fitted OOF models; no multiplicity adjustment",
+  "results": {
+    "covariates": {
+      "auroc": 0.4779710144927536,
+      "balanced_accuracy": 0.4791304347826087,
+      "brier": 0.25031394583485217,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [],
+          "parameters": {
+            "model__C": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7"
+            ]
+          },
+          "inner_score": 0.5171286711141784,
+          "test_metrics": {
+            "auroc": 0.6142857142857143,
+            "balanced_accuracy": 0.48809523809523814,
+            "brier": 0.24541361006133067
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7"
+            ]
+          },
+          "inner_score": 0.5,
+          "test_metrics": {
+            "auroc": 0.5,
+            "balanced_accuracy": 0.5,
+            "brier": 0.25239385148342175
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7"
+            ]
+          },
+          "inner_score": 0.5,
+          "test_metrics": {
+            "auroc": 0.5,
+            "balanced_accuracy": 0.5,
+            "brier": 0.24883704171835916
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7"
+            ]
+          },
+          "inner_score": 0.5282698940960306,
+          "test_metrics": {
+            "auroc": 0.3894230769230769,
+            "balanced_accuracy": 0.4110576923076923,
+            "brier": 0.2559690874683843
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7"
+            ]
+          },
+          "inner_score": 0.5,
+          "test_metrics": {
+            "auroc": 0.5,
+            "balanced_accuracy": 0.5,
+            "brier": 0.24890764532161888
+          }
+        }
+      ],
+      "marker_selection_frequency": {},
+      "auroc_ci95": [
+        0.3860865483228765,
+        0.5689456501614705
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        -0.2700513293582914,
+        -0.03672316651969432
+      ],
+      "improvement_vs_cortisol": -0.1531555555555557
+    },
+    "cortisol": {
+      "auroc": 0.6311265700483093,
+      "balanced_accuracy": 0.5941449275362318,
+      "brier": 0.2372630708939276,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__C": 0.1,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol"
+            ]
+          },
+          "inner_score": 0.6794504255808603,
+          "test_metrics": {
+            "auroc": 0.7740952380952381,
+            "balanced_accuracy": 0.6742857142857144,
+            "brier": 0.20655350094597608
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__C": 1.0,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol"
+            ]
+          },
+          "inner_score": 0.6416063411896745,
+          "test_metrics": {
+            "auroc": 0.6678095238095239,
+            "balanced_accuracy": 0.6095238095238096,
+            "brier": 0.23260734022030932
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol"
+            ]
+          },
+          "inner_score": 0.6070718015818476,
+          "test_metrics": {
+            "auroc": 0.5778846153846154,
+            "balanced_accuracy": 0.5399038461538461,
+            "brier": 0.24122011745828095
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__C": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol"
+            ]
+          },
+          "inner_score": 0.6437607490910408,
+          "test_metrics": {
+            "auroc": 0.5900000000000001,
+            "balanced_accuracy": 0.5264423076923077,
+            "brier": 0.27419446636579653
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol"
+          ],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol"
+            ]
+          },
+          "inner_score": 0.6276875996810207,
+          "test_metrics": {
+            "auroc": 0.6923076923076923,
+            "balanced_accuracy": 0.641025641025641,
+            "brier": 0.23154267442875168
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 1.0
+      },
+      "auroc_ci95": [
+        0.5522329115344573,
+        0.7059092719592719
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        0.0,
+        0.0
+      ],
+      "improvement_vs_cortisol": 0.0
+    },
+    "cortisol_saa": {
+      "auroc": 0.655992270531401,
+      "balanced_accuracy": 0.6071884057971015,
+      "brier": 0.22999839507778788,
+      "selection": [
+        {
+          "fold": 0,
+          "markers": [
+            "cortisol",
+            "saa"
+          ],
+          "parameters": {
+            "model__C": 0.1,
+            "model__l1_ratio": 0.75,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol",
+              "log_saa",
+              "delta_saa"
+            ]
+          },
+          "inner_score": 0.6980390307491756,
+          "test_metrics": {
+            "auroc": 0.788952380952381,
+            "balanced_accuracy": 0.6995238095238094,
+            "brier": 0.19854249334687868
+          }
+        },
+        {
+          "fold": 1,
+          "markers": [
+            "cortisol",
+            "saa"
+          ],
+          "parameters": {
+            "model__C": 0.1,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol",
+              "log_saa",
+              "delta_saa"
+            ]
+          },
+          "inner_score": 0.6509317780984448,
+          "test_metrics": {
+            "auroc": 0.7106666666666667,
+            "balanced_accuracy": 0.6042857142857143,
+            "brier": 0.22161001086136908
+          }
+        },
+        {
+          "fold": 2,
+          "markers": [
+            "cortisol",
+            "saa"
+          ],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol",
+              "log_saa",
+              "delta_saa"
+            ]
+          },
+          "inner_score": 0.6474148131692358,
+          "test_metrics": {
+            "auroc": 0.5503846153846154,
+            "balanced_accuracy": 0.5211538461538462,
+            "brier": 0.24517124132201895
+          }
+        },
+        {
+          "fold": 3,
+          "markers": [
+            "cortisol",
+            "saa"
+          ],
+          "parameters": {
+            "model__C": 10.0,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol",
+              "log_saa",
+              "delta_saa"
+            ]
+          },
+          "inner_score": 0.6667955021399701,
+          "test_metrics": {
+            "auroc": 0.6438461538461538,
+            "balanced_accuracy": 0.5605769230769231,
+            "brier": 0.2588847108308922
+          }
+        },
+        {
+          "fold": 4,
+          "markers": [
+            "cortisol",
+            "saa"
+          ],
+          "parameters": {
+            "model__C": 0.01,
+            "model__l1_ratio": 0.25,
+            "select__columns": [
+              "age",
+              "female",
+              "wake_hours",
+              "visit_4",
+              "visit_5",
+              "visit_6",
+              "visit_7",
+              "log_cortisol",
+              "delta_cortisol",
+              "log_saa",
+              "delta_saa"
+            ]
+          },
+          "inner_score": 0.6444408337763602,
+          "test_metrics": {
+            "auroc": 0.7238974358974359,
+            "balanced_accuracy": 0.6717948717948719,
+            "brier": 0.22563298774028023
+          }
+        }
+      ],
+      "marker_selection_frequency": {
+        "cortisol": 1.0,
+        "saa": 1.0
+      },
+      "auroc_ci95": [
+        0.5768248844030366,
+        0.7287160579527864
+      ],
+      "valid_bootstrap_draws": 1000,
+      "improvement_vs_cortisol_ci95": [
+        -0.0054552648404898926,
+        0.05790198726606222
+      ],
+      "improvement_vs_cortisol": 0.02486570048309167
+    }
+  }
+}

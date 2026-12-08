@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "salivary-stress-signature"
+version = "0.1.0"
+description = "01A public-data benchmarks for salivary stress marker panels"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26,<3", "pandas>=2.2,<3", "scipy>=1.13,<2",
+  "scikit-learn>=1.5,<1.8", "statsmodels>=0.14,<0.15",
+  "matplotlib>=3.8,<4", "openpyxl>=3.1,<4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+xgb = ["xgboost>=2.1,<4"]
+
+[project.scripts]
+saliva = "salivary_stress.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

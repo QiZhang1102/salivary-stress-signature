@@ -1,0 +1,71 @@
+{
+  "tsst": {
+    "subjects": 144,
+    "observations": 1008,
+    "sha256": "dc1c7de0f32cbf7f555e7d9b74b290efa8ec6a3498d76ada09e139b7a8fd1472",
+    "missing": {
+      "subject": 0,
+      "target": 0,
+      "age": 0,
+      "female": 0,
+      "wake_hours": 0,
+      "visit": 0,
+      "source_slot": 0,
+      "phase": 0,
+      "cortisol": 3,
+      "log_cortisol": 3,
+      "delta_cortisol": 3,
+      "saa": 14,
+      "log_saa": 14,
+      "delta_saa": 22
+    },
+    "target_by_subject": {
+      "1": 75,
+      "0": 69
+    }
+  },
+  "academic4": {
+    "subjects": 81,
+    "observations": 81,
+    "sha256": "509d2a8fca3e8b12d13bc8bf25a22257d08eab94c6be23a35fb355909a4f9f6a",
+    "missing": {
+      "subject": 0,
+      "target": 0,
+      "female": 0,
+      "cortisol": 0,
+      "log_cortisol": 0,
+      "il1b": 0,
+      "log_il1b": 0,
+      "crp": 0,
+      "log_crp": 0,
+      "iga": 0,
+      "log_iga": 0
+    },
+    "target_by_subject": null
+  },
+  "mast": {
+    "subjects": 371,
+    "observations": 1855,
+    "sha256": "89459ef78a99bbde808c523299df084709a07c976fea3755294d19417196d939",
+    "missing": {
+      "subject": 0,
+      "target": 0,
+      "age": 0,
+      "female": 0,
+      "bmi": 0,
+      "visit": 0,
+      "cortisol": 0,
+      "log_cortisol": 0,
+      "delta_cortisol": 0
+    },
+    "target_by_subject": {
+      "1": 240,
+      "0": 131
+    }
+  },
+  "notes": [
+    "MAST current recoded snapshot has 240 stress / 131 control; paper reports 241 / 130. Resolve with source authors before confirmatory work.",
+    "TSST visit order is verified from its codebook; elapsed minutes are not inferred from column names.",
+    "Nonpositive biomarker values become missing for log analysis; no fabricated detection-limit values."
+  ]
+}
