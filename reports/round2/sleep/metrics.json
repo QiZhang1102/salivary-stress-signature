@@ -1,0 +1,253 @@
+{
+  "cohort": {
+    "subjects": 25,
+    "psg_hours": 173.36055555555555,
+    "complete_60s_windows": 10391,
+    "ml_windows": 10320,
+    "ambiguous_or_pb_windows_excluded": 71,
+    "positive_windows": 2458,
+    "positive_prevalence": 0.23817829457364342,
+    "confirmed_event_count": 3318,
+    "annotation_kind_counts": {
+      "HYP-C": 1076,
+      "HYP-O": 1433,
+      "APNEA-O": 216,
+      "HYP-M": 114,
+      "APNEA-M": 136,
+      "POSSIBLE": 19,
+      "APNEA-C": 343,
+      "PB EVENT": 91
+    },
+    "stage_code_counts": {
+      "0": 4707,
+      "2": 3403,
+      "3": 6985,
+      "4": 673,
+      "5": 1990,
+      "1": 3016,
+      "8": 15
+    },
+    "stage_duration_differences_seconds": {
+      "30": 4,
+      "18": 2,
+      "27": 1,
+      "15": 1,
+      "1": 3,
+      "9": 1,
+      "21": 1,
+      "3": 1,
+      "19": 2,
+      "8": 1,
+      "14": 1,
+      "25": 1,
+      "13": 1,
+      "26": 1,
+      "20": 3,
+      "10": 1
+    }
+  },
+  "quality_review_rules": {
+    "seconds": 624098,
+    "full_window_seconds": 623460,
+    "review_seconds": 10380,
+    "event_seconds": 61005,
+    "review_event_seconds": 1187,
+    "events": 3318,
+    "events_intersecting_review": 51,
+    "uncertain_or_pb_events": 110,
+    "review_window_fraction": 0.016649023193147917,
+    "event_seconds_intersecting_review_fraction": 0.019457421522825997,
+    "events_intersecting_review_fraction": 0.015370705244122965,
+    "night_review_fraction_median": 0.005633802816901409,
+    "night_review_fraction_range": [
+      0.0,
+      0.08587257617728532
+    ],
+    "flag_reason_window_counts": {
+      "invalid_oximetry": 64,
+      "coupled_low": 172,
+      "nonfinite": 0,
+      "all_channels_frozen": 42
+    }
+  },
+  "models": {
+    "oximetry": {
+      "auroc": 0.7995633692588527,
+      "auprc": 0.5767798298337365,
+      "brier": 0.14050249802610174,
+      "conditional_subject_bootstrap_95ci": {
+        "auroc": [
+          0.7538541337125911,
+          0.8454960112931162
+        ],
+        "auprc": [
+          0.4217410881512866,
+          0.7044519267334864
+        ],
+        "brier": [
+          0.11884695063372896,
+          0.1618084077929464
+        ]
+      },
+      "macro_subject_auroc": 0.7696966543536532,
+      "subjects_with_both_classes": 25
+    },
+    "multichannel": {
+      "auroc": 0.8492345792421301,
+      "auprc": 0.6680689151581805,
+      "brier": 0.12083082274207965,
+      "conditional_subject_bootstrap_95ci": {
+        "auroc": [
+          0.8120575834838667,
+          0.880921766534
+        ],
+        "auprc": [
+          0.5315937984275914,
+          0.7666281338508283
+        ],
+        "brier": [
+          0.10450417572378434,
+          0.13719169911707954
+        ]
+      },
+      "macro_subject_auroc": 0.816964563269496,
+      "subjects_with_both_classes": 25
+    },
+    "training_prevalence": {
+      "auroc": 0.25053677151365533,
+      "auprc": 0.15879175205030407,
+      "brier": 0.1838696085706045,
+      "conditional_subject_bootstrap_95ci": {
+        "auroc": [
+          0.19099202643043714,
+          0.3216148091578909
+        ],
+        "auprc": [
+          0.11953521429342422,
+          0.21475143472268574
+        ],
+        "brier": [
+          0.14817159251748388,
+          0.22086688666261545
+        ]
+      },
+      "macro_subject_auroc": 0.5,
+      "subjects_with_both_classes": 25
+    }
+  },
+  "paired_multichannel_minus_oximetry_auroc": {
+    "estimate": 0.04967120998327734,
+    "conditional_95ci": [
+      0.025096297217659422,
+      0.07637292970853576
+    ]
+  },
+  "circular_shift_negative_control": {
+    "iterations": 20,
+    "auroc_values": [
+      0.5424322978622905,
+      0.5762963552112012,
+      0.5393545939631135,
+      0.5699925629227858,
+      0.5581756464596055,
+      0.5536559351001688,
+      0.5642706137751725,
+      0.5697009945150262,
+      0.5884002346001478,
+      0.563417538793165,
+      0.5620264503697736,
+      0.5303051582019287,
+      0.5725461991940303,
+      0.5433553347730036,
+      0.567632641503693,
+      0.5037153820407729,
+      0.5780363994528066,
+      0.5138976628783041,
+      0.5745696875661714,
+      0.5034108768858414
+    ],
+    "observed_auroc": 0.8492345792421301,
+    "monte_carlo_upper_tail_fraction": 0.047619047619047616,
+    "interpretation": "Exploratory temporal negative control, not an exact exchangeable permutation test. Confirmed labels and the POSSIBLE/PB unknown mask are shifted together; per-person eligible window counts and positive counts are exactly preserved. Models are refitted on the shifted known windows."
+  },
+  "synthetic_software_stress_test": {
+    "all_frozen": {
+      "count": 511,
+      "sum": 511,
+      "mean": 1.0
+    },
+    "low_spo2_only": {
+      "count": 511,
+      "sum": 0,
+      "mean": 0.0
+    },
+    "missing_all": {
+      "count": 511,
+      "sum": 511,
+      "mean": 1.0
+    },
+    "oximetry_zero": {
+      "count": 511,
+      "sum": 511,
+      "mean": 1.0
+    },
+    "stable_spo2": {
+      "count": 511,
+      "sum": 0,
+      "mean": 0.0
+    }
+  },
+  "design": {
+    "validation": "leave-one-subject-out, 25 folds",
+    "window_seconds": 60,
+    "positive_label": "at least 10 seconds overlapping confirmed apnea/hypopnea",
+    "features": [
+      "SpO2_median",
+      "SpO2_std",
+      "SpO2_q05",
+      "SpO2_q95",
+      "SpO2_diff_std",
+      "Pulse_median",
+      "Pulse_std",
+      "Pulse_q05",
+      "Pulse_q95",
+      "Pulse_diff_std",
+      "Flow_median",
+      "Flow_std",
+      "Flow_q05",
+      "Flow_q95",
+      "Flow_diff_std",
+      "ribcage_median",
+      "ribcage_std",
+      "ribcage_q05",
+      "ribcage_q95",
+      "ribcage_diff_std",
+      "abdo_median",
+      "abdo_std",
+      "abdo_q05",
+      "abdo_q95",
+      "abdo_diff_std",
+      "SpO2_below90_fraction",
+      "flow_ribcage_correlation",
+      "flow_abdo_correlation"
+    ],
+    "oximetry_features": [
+      "SpO2_median",
+      "SpO2_std",
+      "SpO2_q05",
+      "SpO2_q95",
+      "SpO2_diff_std",
+      "Pulse_median",
+      "Pulse_std",
+      "Pulse_q05",
+      "Pulse_q95",
+      "Pulse_diff_std",
+      "SpO2_below90_fraction"
+    ],
+    "hyperparameters": "fixed L2 logistic regression C=1; no tuning",
+    "bootstrap_iterations": 1000,
+    "clinical_quality_labels_available": false,
+    "prospective_workflow_validation": false,
+    "training_prevalence_baseline_note": "Use Brier for this baseline. Its pooled LOSO AUROC is anticorrelated with held-person burden because excluding a high-burden person lowers the training prior; per-person AUROC is exactly 0.5."
+  }
+}

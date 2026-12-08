@@ -58,6 +58,8 @@ Source: [OSF](https://osf.io/jbecx/), `Data/Recode_Data/MAST_371_20261204_Raw_Re
 
 The checked recoded file has **240 stress / 131 control**. The paper reports **241 / 130**. Do not silently modify a participant's label to force agreement. Resolve the source discrepancy before a confirmatory transfer analysis. Raw and recoded versions must not be mixed without checking the recoding notes.
 
+Round 2 compared the current author's raw and recoded workbooks by participant: all 371 group labels agree at 240/131, while assay differences are rounding-sized. The paper discrepancy remains unresolved. An explicitly exploratory source-only TSST→MAST transfer and all single-control-relabeling sensitivity scenarios are now complete; see [round 2 results](../reports/round2/saliva/RESULTS.md). No labels were corrected to match the paper.
+
 `Cortisol_01`–`05` are nmol/L according to the paper. This is distinct from the ng/mL units in the academic dataset. Five timepoints correspond to two baselines, immediately after the task, approximately +30 min, and approximately +60 min. Baseline change uses timepoint 2. State-anxiety/PANAS variables are available upstream but are not used as cortisol classifier inputs.
 
 ## Shared processing rules

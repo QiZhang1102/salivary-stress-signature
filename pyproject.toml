@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "salivary-stress-signature"
 version = "0.1.0"
-description = "01A public-data benchmarks for salivary stress marker panels"
+description = "Public-data validation for salivary markers, sleep signal quality and skin hydration"
 requires-python = ">=3.11"
 dependencies = [
   "numpy>=1.26,<3", "pandas>=2.2,<3", "scipy>=1.13,<2",
@@ -16,6 +16,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8,<10"]
 xgb = ["xgboost>=2.1,<4"]
+sleep = ["pyedflib>=0.1.40,<0.2"]
 
 [project.scripts]
 saliva = "salivary_stress.cli:main"

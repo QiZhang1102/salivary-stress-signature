@@ -1,0 +1,136 @@
+{
+  "status": "public-paired-treatment-analysis-complete; target-sensor-validation-not-supported",
+  "n_participants": 61,
+  "endpoint": "(after-before) active minus (after-before) vehicle",
+  "units": "SkinUp arbitrary units",
+  "seed": 20261207,
+  "bootstrap_replicates": 20000,
+  "bootstrap_unit": "participant; complete active/vehicle pair retained",
+  "primary": {
+    "mean_difference": 0.5950819672131147,
+    "sd_difference": 3.3547193737334764,
+    "paired_t_ci95": [
+      -0.2641015589485035,
+      1.454265493374733
+    ],
+    "paired_t_statistic": 1.3854329449892682,
+    "paired_t_pvalue": 0.171049050632543,
+    "paired_t_df": 60,
+    "participant_bootstrap_ci95": [
+      -0.1999999999999998,
+      1.4540983606557378
+    ],
+    "standardized_paired_effect_dz": 0.17738651163266939
+  },
+  "measurement_summaries": {
+    "before_active": {
+      "mean": 14.052459016393442,
+      "ci95": [
+        13.50983606557377,
+        14.60327868852459
+      ],
+      "sd": 2.212811677284283
+    },
+    "after_active": {
+      "mean": 15.191803278688527,
+      "ci95": [
+        14.675409836065574,
+        15.716393442622952
+      ],
+      "sd": 2.1167030245145564
+    },
+    "before_vehicle": {
+      "mean": 14.70327868852459,
+      "ci95": [
+        13.954098360655738,
+        15.470532786885242
+      ],
+      "sd": 3.0367179219850033
+    },
+    "after_vehicle": {
+      "mean": 15.247540983606559,
+      "ci95": [
+        14.716393442622953,
+        15.777090163934425
+      ],
+      "sd": 2.1274089528012747
+    },
+    "delta_active": {
+      "mean": 1.139344262295082,
+      "ci95": [
+        0.3721311475409834,
+        1.908196721311475
+      ],
+      "sd": 3.0743171972827064
+    },
+    "delta_vehicle": {
+      "mean": 0.5442622950819671,
+      "ci95": [
+        -0.33278688524590183,
+        1.3836065573770493
+      ],
+      "sd": 3.419041024915414
+    }
+  },
+  "sensitivity": {
+    "sign_flip": {
+      "observed_mean": 0.5950819672131147,
+      "two_sided_pvalue": 0.17621823781762183,
+      "n_permutations": 100000,
+      "extreme_draws": 17621,
+      "monte_carlo_se": 0.0012048459257435113,
+      "assumption": "independent paired differences with sign exchangeability/symmetric null; allocation was not documented as random"
+    },
+    "wilcoxon_two_sided_pvalue": 0.3971900661796236,
+    "median_difference": 0.3999999999999986,
+    "median_bootstrap_ci95": [
+      -0.3999999999999986,
+      1.0999999999999996
+    ],
+    "trimmed_mean_20pct": 0.20810810810810804,
+    "trimmed_mean_20pct_bootstrap_ci95": [
+      -0.4757432432432432,
+      1.0054054054054051
+    ],
+    "baseline_difference_mean": -0.6508196721311473,
+    "post_difference_mean": -0.05573770491803273,
+    "baseline_adjusted_post_difference": {
+      "model": "post active-minus-vehicle = intercept + slope*(baseline active-minus-vehicle); HC3 covariance",
+      "estimand": "expected post difference at zero baseline difference; exploratory, distinct from change-score estimand",
+      "estimate": 0.010596637275478694,
+      "ci95": [
+        -0.5280353154176375,
+        0.5492285899685948
+      ],
+      "pvalue": 0.9692421126722014,
+      "baseline_slope": 0.1019243041260503
+    },
+    "allocation_side": {
+      "left": {
+        "n": 31,
+        "mean": 0.4419354838709675,
+        "ci95": [
+          -0.5903225806451613,
+          1.5387096774193545
+        ]
+      },
+      "right": {
+        "n": 30,
+        "mean": 0.7533333333333336,
+        "ci95": [
+          -0.45,
+          2.14
+        ]
+      }
+    },
+    "leave_one_participant_out_mean_range": [
+      0.37499999999999994,
+      0.7
+    ],
+    "positive_difference_count": 33,
+    "negative_difference_count": 27,
+    "zero_difference_count": 1
+  },
+  "interpretation": "The estimated incremental change is uncertain; no reliable superiority or sensor performance demonstrated.",
+  "analysis_design": "Exploratory reanalysis after viewing the published results; not preregistered. Sensitivities unadjusted for multiplicity."
+}

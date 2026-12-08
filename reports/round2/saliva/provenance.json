@@ -1,0 +1,51 @@
+{
+  "script_sha256": "7b7ad309c9855b2a5d63a7d31c864ef70e5606a36ca06550ac7fb190186c8fee",
+  "source_hashes": {
+    "tsst": {
+      "sha256": "dc1c7de0f32cbf7f555e7d9b74b290efa8ec6a3498d76ada09e139b7a8fd1472",
+      "url": "https://osf.io/download/2ceky/"
+    },
+    "academic4": {
+      "sha256": "509d2a8fca3e8b12d13bc8bf25a22257d08eab94c6be23a35fb355909a4f9f6a",
+      "url": "https://ndownloader.figshare.com/files/61165413"
+    },
+    "mast": {
+      "sha256": "89459ef78a99bbde808c523299df084709a07c976fea3755294d19417196d939",
+      "url": "https://osf.io/download/6b12cecff4a32e540b235e96/"
+    }
+  },
+  "processed_sha256": {
+    "tsst": "b21c4ab257ce4f206973a3b536ac9387714ef33b337ee4875f37b77e24498913",
+    "academic4": "f90a4339e5771d6008a3f1eadfce7bad852cfa2cd14396cf489e72a6050c1d33",
+    "mast": "95c4e5881f76730aa8f094eaed77eb601cb3275c02b5a20acf0cb66d1fffa86c"
+  },
+  "processing_code_sha256": "ff4aa5794d0c2496b69a108438391a727ec0a89aafce5c5b7974ce8fbd32e2e6",
+  "benchmark_code_sha256": "938a15d248e701132503c2d88a8a8ecdf215bd2a5366003ca76a513c06b7f130",
+  "seeds": [
+    20261207,
+    20261224,
+    20261248,
+    20261286,
+    20261344
+  ],
+  "permutations": 99,
+  "extra_source": {
+    "filename": "MAST_371_20261204_Raw.xlsx",
+    "url": "https://osf.io/download/6b12ceb07a80d26b1f5a7438/",
+    "sha256": "5bd99607215a2c2312676f12b7ef9f3947586a51c1a1a3dcc3c2479959c0ad46"
+  },
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5"
+  },
+  "completed_utc": "2026-12-08T02:51:28.421573+00:00",
+  "elapsed_seconds": 154.53597807884216,
+  "command": "python scripts/saliva_round2.py --permutations 99 --seed-count 5",
+  "private_cache_directory": "runs/round2/saliva/35ff54b8e178",
+  "source_protocol_checked_date": "2026-12-07"
+}

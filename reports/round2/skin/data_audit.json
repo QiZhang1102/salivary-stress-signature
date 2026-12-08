@@ -1,0 +1,41 @@
+{
+  "sheet": "Sheet1",
+  "worksheet_extent": "A1:U70",
+  "raw_ranges": [
+    "A8:E38",
+    "J8:N37"
+  ],
+  "statistical_block": "S8:T68",
+  "source_p_cell": "S70",
+  "participants": 61,
+  "unique_participant_ids": 61,
+  "raw_measurements": 244,
+  "missing_raw_measurements": 0,
+  "allocation_counts": {
+    "left": 31,
+    "right": 30
+  },
+  "duplicate_participant_ids": 0,
+  "id_is_age": false,
+  "individual_ages_available": false,
+  "unit": "SkinUp arbitrary units; not absolute water percentage",
+  "source_formula_count": 129,
+  "max_cached_delta_absolute_error": 0.0,
+  "max_statistical_block_absolute_error": 8.881784197001252e-16,
+  "source_paired_t_pvalue": 0.17104905063254322,
+  "recomputed_paired_t_pvalue": 0.171049050632543,
+  "warnings": [
+    "A2 caption says left/right n=16/17; actual raw panels contain 31/30, total 61.",
+    "A2 calls allocation random; article Methods describes a systematic age-parity allocation.",
+    "Workbook uses placebo; article calls the comparator vehicle. Analysis labels it vehicle.",
+    "Supplementary Data 5 workbook title says Supplementary Table 1; identify by file/hash.",
+    "IDs are not ages; no age subgroup reconstruction is justified by this workbook."
+  ],
+  "target_sensor_data_available": {
+    "within_person_before_after_skinup": true,
+    "frequency_resolved_raw_impedance": false,
+    "paired_corneometer": false,
+    "mask_residue_pressure_temperature_labels": false,
+    "electrode_batch": false
+  }
+}

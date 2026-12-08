@@ -1,0 +1,26 @@
+{
+  "executed_at_utc": "2026-12-08T02:46:25.277422+00:00",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13247230/",
+  "download_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-026-10006-4/MediaObjects/42003_2026_10006_MOESM8_ESM.xlsx",
+  "source_filename": "42003_2026_10006_MOESM8_ESM.xlsx",
+  "source_sha256": "faf9d17616522af3a98b355d884724bf37467399094b6613bb1c38afe6bbc0e8",
+  "source_bytes": 18383,
+  "source_license": "Article CC BY 4.0; supplementary workbook linked by the article",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "script_sha256": "67ac5513a288518b1b6822e9b203d8351518355a5eb76cadd36281e30dafb135",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5"
+  },
+  "seed": 20261207,
+  "bootstrap": 20000,
+  "sign_flip_permutations": 100000,
+  "raw_workbook_modified": false,
+  "export_contains_individual_records": false,
+  "download_note": "PMC binary endpoint returned a preparation HTML page; the audited workbook was obtained from the publisher's official static-content.springer.com endpoint."
+}

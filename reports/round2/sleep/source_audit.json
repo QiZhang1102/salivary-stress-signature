@@ -1,0 +1,41 @@
+{
+  "all_75_files_verified_against_pinned_official_manifest": true,
+  "selected_channels": {
+    "SpO2": {
+      "records": 25,
+      "samples": 4992784,
+      "nonfinite_samples": 0,
+      "digital_outside_header_count": 14958
+    },
+    "Pulse": {
+      "records": 25,
+      "samples": 4992784,
+      "nonfinite_samples": 0,
+      "digital_outside_header_count": 2582564
+    },
+    "Flow": {
+      "records": 25,
+      "samples": 4992784,
+      "nonfinite_samples": 0,
+      "digital_outside_header_count": 1486846
+    },
+    "ribcage": {
+      "records": 25,
+      "samples": 4992784,
+      "nonfinite_samples": 0,
+      "digital_outside_header_count": 1230735
+    },
+    "abdo": {
+      "records": 25,
+      "samples": 4992784,
+      "nonfinite_samples": 0,
+      "digital_outside_header_count": 1277775
+    }
+  },
+  "sampling_frequencies_hz": [
+    8.0
+  ],
+  "stage_epoch_assumption": "30 seconds; no stage labels used as model inputs or quality ground truth",
+  "per_record_audit_retained_locally": "runs/sleep_round2/edf_audit.json",
+  "review_rule_note": "Out-of-header digital values are audited but are not called clipping; quantized/stable SpO2 and low SpO2 alone are not rejected."
+}
